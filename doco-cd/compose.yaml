@@ -24,7 +24,7 @@ services:
           url: harbor.int.cyshield.com/tmpoci/doco-cd:v1.0.0-main
           interval: 30
           deployments:
-            - name: my-app2
+            - name: app2
               working_dir: app
               compose_files:
                 - docker-compose.yaml
