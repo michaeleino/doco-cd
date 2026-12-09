@@ -18,7 +18,7 @@ services:
         - source: git
           url: https://github.com/michaeleino/doco-cd.git
           reference: main
-          interval: 30
+          interval: 3
       # Private repository: uncomment these two lines, the "secrets" lines below
       # and the top-level "secrets" block. See the Getting Started guide.
       # GIT_AUTH_DOMAINS lists the hosts that receive the token.
