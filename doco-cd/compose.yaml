@@ -21,7 +21,7 @@ services:
           interval: 30
         - source: oci
           verify: false
-          url: harbor.int.cyshield.com/tmpoci/doco-cd
+          url: harbor.int.cyshield.com/tmpoci/doco-cd:v1.0.4-main
           interval: 30
           # deployments:
           #   - name: app2
