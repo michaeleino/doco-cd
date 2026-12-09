@@ -18,7 +18,15 @@ services:
         - source: git
           url: https://github.com/michaeleino/doco-cd.git
           reference: main
-          interval: 300
+          interval: 30
+        - source: oci
+          url: harbor.int.cyshield.com/tmpoci/doco-cd:v1.0.0-main
+          interval: 30
+          deployments:
+            - name: my-app2
+              working_dir: app
+              compose_files:
+                - docker-compose.yaml
       # Private repository: uncomment these two lines, the "secrets" lines below
       # and the top-level "secrets" block. See the Getting Started guide.
       # GIT_AUTH_DOMAINS lists the hosts that receive the token.
@@ -44,9 +52,9 @@ services:
 volumes:
   doco-cd_data:
 
-secrets:
-  ssh_private_key:
-    file: ./path/to/your/id_ed25519
+# secrets:
+#   ssh_private_key:
+#     file: ./path/to/your/id_ed25519
 # Path of the token file.
 # secrets:
 #   git_access_token:
