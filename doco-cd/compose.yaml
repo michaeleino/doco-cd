@@ -16,7 +16,7 @@ services:
       SELF_UPDATE_STRATEGY: auto
       POLL_CONFIG: |
         - source: git
-          url: git@github.com:michaeleino/doco-cd.git
+          url: https://github.com/michaeleino/doco-cd.git
           reference: main
           interval: 30
       # Private repository: uncomment these two lines, the "secrets" lines below
@@ -44,6 +44,9 @@ services:
 volumes:
   doco-cd_data:
 
+secrets:
+  ssh_private_key:
+    file: ./path/to/your/id_ed25519
 # Path of the token file.
 # secrets:
 #   git_access_token:
