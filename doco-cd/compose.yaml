@@ -37,6 +37,7 @@ services:
     volumes:
       - /var/run/docker.sock:/var/run/docker.sock
       - doco-cd_data:/data
+      - /etc/ssl/certs/ca-certificates.crt:/etc/ssl/certs/ca-certificates.crt:ro
 
     # The health gate decides whether the new version is kept. Without a
     # healthcheck doco-cd falls back to running `doco-cd healthcheck` inside
