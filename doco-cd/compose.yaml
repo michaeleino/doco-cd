@@ -23,11 +23,11 @@ services:
           verify: false
           url: harbor.int.cyshield.com/tmpoci/doco-cd:v1.0.1-main
           interval: 30
-          deployments:
-            - name: app2
-              working_dir: app
-              compose_files:
-                - docker-compose.yaml
+          # deployments:
+          #   - name: app2
+          #     working_dir: app
+          #     compose_files:
+          #       - docker-compose.yaml
       # Private repository: uncomment these two lines, the "secrets" lines below
       # and the top-level "secrets" block. See the Getting Started guide.
       # GIT_AUTH_DOMAINS lists the hosts that receive the token.
